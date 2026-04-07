@@ -1,0 +1,98 @@
+.App {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.kpis {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 40px;
+}
+
+.kpi {
+  background-color: #f0f0f0;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  width: 200px;
+}
+
+.kpi h3 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.kpi p {
+  font-size: 24px;
+  font-weight: bold;
+  color: #007bff;
+}
+
+.charts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  margin-bottom: 40px;
+}
+
+.chart {
+  width: 45%;
+  margin-bottom: 20px;
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.table-container {
+  margin-top: 40px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+table th, table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+table th {
+  background-color: #f2f2f2;
+  font-weight: bold;
+}
+
+h1 {
+  color: #333;
+}
+
+h3 {
+  color: #555;
+}
+
+.insights {
+  margin-top: 40px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.insights h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.insights h3 {
+  color: #555;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.insights p {
+  color: #666;
+  line-height: 1.6;
+}
